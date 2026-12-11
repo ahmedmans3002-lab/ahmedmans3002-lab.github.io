@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تطبيقاتك برو</title>
+<meta name="claude:search" content="موقع تطبيقاتك برو لتحميل برامج وتطبيقات للويندوز والأندرويد: سنتر برو لإدارة السناتر، فلاش بوست لتسريع الجهاز والنت، تاسك فلو للمهام، ومضة مونتاج للفيديو. هيدر أزرق غامق بلابتوب وأيقونات، كروت برامج بعلامة مجاني أو مدفوع، وصفحة لكل برنامج فيها المميزات والتحميل. Software download site, app store landing page.">
+<meta name="description" content="تطبيقاتك برو: برامج وتطبيقات للويندوز والأندرويد في مكان واحد. سنتر برو، فلاش بوست، تاسك فلو، ومضة مونتاج.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+/* VOICE: a confident Arabic software store, built from the owner's design.
+   IDEA: an app shelf: a glowing laptop throwing app icons, then cards on a clean shelf.
+   PICTURE: the hero laptop with floating app icons from the design, beside the big brand mark.
+   COLOUR and TYPE: navy #0a2a7a / royal #1746c4 / gold #f5b301 on white and pale blue; Cairo.
+   LAYOUT: top strip, white nav, navy hero with search, category tiles, program cards, trust strip, navy footer. */
+:root{color-scheme:light;--navy:#0a2a7a;--navy2:#071d58;--blue:#1746c4;--blue2:#2a63e0;--gold:#f5b301;--bg:#f3f7fd;--ink:#0f1f4b;--mut:#5b6b8c;--line:#dbe5f5;--ok:#15a34a;--red:#e03131}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Cairo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance}a{color:inherit}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:1300px;margin:auto;padding:0 max(3vw,14px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.strip{background:linear-gradient(90deg,#0a2a7a,#123aa6);color:#fff;font-size:15px;font-weight:600}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;height:44px;gap:12px}
+.strip a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;opacity:.95}
+.strip a:hover{opacity:1;color:var(--gold)}
+.strip .ic{font-size:20px}
+.nav{background:#fff;box-shadow:0 4px 18px rgba(10,40,120,.08);position:sticky;top:0;z-index:30}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:78px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand img{width:78px}
+.brand b{display:block;font-size:28px;font-weight:900;color:var(--navy);line-height:1}
+.brand small{display:block;font-weight:800;color:#1b2f66;letter-spacing:.5px;font-size:15px;direction:ltr;text-align:right}
+.menu{display:flex;gap:2px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+.menu a{flex:none;display:inline-flex;align-items:center;gap:7px;height:46px;padding:0 12px;font-size:15.5px;border-radius:14px;text-decoration:none;font-weight:700;color:#1b2f66;white-space:nowrap}
+.menu a i{color:var(--blue2);font-size:18px}
+.menu a:hover{background:#eef4ff}
+.menu a[aria-current=true]{background:linear-gradient(#2459dc,#123fb4);color:#fff;box-shadow:0 5px 12px rgba(23,70,196,.3)}.menu a[aria-current=true] i{color:#fff}
+.burger{display:none;margin-inline-start:auto;width:46px;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;color:var(--navy);cursor:pointer}
+@media(max-width:1180px){.menu{position:absolute;top:78px;left:0;right:0;background:#fff;flex-direction:column;padding:10px;box-shadow:0 12px 24px rgba(10,40,120,.15);display:none}.menu.on{display:flex}.burger{display:block}.brand img{width:60px}.brand b{font-size:24px}}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<div class="strip"><div class="wrap">
+  <span style="display:flex;gap:18px;align-items:center"><a href="#contact"><i class="fa-solid fa-envelope"></i>تواصل معنا</a></span>
+  <span style="display:flex;gap:16px;align-items:center"><a class="ic" href="https://wa.me/201128063600" target="_blank" rel="noopener" aria-label="واتساب"><i class="fa-brands fa-whatsapp"></i></a></span>
+</div></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#home"><img src="img/logo.png" alt=""><span><b>تطبيقاتك برو</b><small>Tatbiqatak Pro</small></span></a>
+  <button class="burger" id="burger" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+  <nav class="menu" id="menu">
+    <a href="#home" data-r="home"><i class="fa-solid fa-house"></i>الرئيسية</a>
+    <a href="#free" data-r="free"><i class="fa-solid fa-gift"></i>البرامج المجانية</a>
+    <a href="#paid" data-r="paid"><i class="fa-regular fa-gem"></i>البرامج المدفوعة</a>
+    <a href="#new" data-r="new"><i class="fa-solid fa-star"></i>أحدث البرامج</a>
+    <a href="#categories" data-r="categories"><i class="fa-solid fa-table-cells-large"></i>التصنيفات</a>
+    <a href="#about" data-r="about"><i class="fa-solid fa-users"></i>من نحن</a>
+    <a href="#contact" data-r="contact"><i class="fa-solid fa-comments"></i>تواصل معنا</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:radial-gradient(700px 360px at 30% 55%,rgba(64,140,255,.45),transparent 70%),radial-gradient(500px 260px at 85% 20%,rgba(80,150,255,.25),transparent 70%),linear-gradient(100deg,#082670 0%,#0c3090 45%,#0a2672 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--bg);clip-path:ellipse(75% 100% at 50% 100%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:20px;min-height:400px;padding-top:26px;padding-bottom:70px;z-index:1}
+.hx{display:flex;align-items:center;gap:16px}.hx>div{min-width:0}
+.hero h1{font-size:clamp(38px,5.4vw,82px);font-weight:900;letter-spacing:0;white-space:nowrap}
+.hero h1 span{color:var(--gold)}
+.hx img{width:clamp(80px,10vw,150px);flex:none}
+.hero .lead{font-size:clamp(18px,2vw,26px);font-weight:800;margin:10px 0 6px}
+.checks{display:flex;gap:10px 22px;flex-wrap:wrap;font-weight:700;font-size:18px}
+.checks i{color:#4ade80;margin-inline-end:6px}
+.search{display:flex;align-items:center;gap:10px;background:#fff;border-radius:34px;padding:6px 18px 6px 6px;margin-top:22px;box-shadow:0 10px 30px rgba(0,10,60,.35);border:3px solid rgba(255,255,255,.6)}
+.search i{color:#1b2f66;font-size:22px}
+.search input{flex:1;border:0;outline:0;height:50px;font-size:18px;font-weight:600;color:var(--ink);background:none}
+.search button{height:54px;padding:0 26px;border-radius:28px;border:0;background:linear-gradient(#2459dc,#123fb4);color:#fff;font-weight:800;font-size:18px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.hero .art{position:relative}
+.hero .art img{width:100%;max-width:700px;display:block;margin:auto;filter:drop-shadow(0 20px 30px rgba(0,10,60,.45))}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .art{order:2}.hx{grid-template-columns:minmax(0,1fr) auto}}
+</style>
+<section class="hero" id="heroSec"><div class="wrap">
+  <div>
+    <div class="hx"><img src="img/logo-hero.png" alt=""><h1>تطبيقاتك <span>برو</span></h1></div><p class="lead">كل ما تحتاجه من برامج وتطبيقات في مكان واحد</p>
+    <div class="checks"><span><i class="fa-solid fa-circle-check"></i>برامج مجانية</span><span><i class="fa-solid fa-circle-check"></i>برامج مدفوعة</span><span><i class="fa-solid fa-circle-check"></i>تحميل آمن وسريع</span></div>
+    <form class="search" id="sForm" role="search"><i class="fa-solid fa-magnifying-glass"></i><input id="q" placeholder="ابحث عن برنامج أو تطبيق ..." aria-label="ابحث عن برنامج"><button type="submit"><i class="fa-solid fa-magnifying-glass"></i>بحث الآن</button></form>
+  </div>
+  <div class="art"><img src="img/hero.png" alt="لابتوب وحواليه أيقونات برامج"></div>
+</div></section>
+
+<style>
+main{padding-bottom:30px}
+.sec{margin-top:26px}
+.st{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.st h2{display:flex;align-items:center;gap:10px;font-size:clamp(22px,2.4vw,30px);font-weight:900;color:var(--navy);flex:none}
+.st h2 i{color:var(--blue2)}
+.st::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,transparent,#c8d7f2)}
+.cats{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
+.cat{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:86px;border-radius:16px;border:1.5px solid var(--line);background:linear-gradient(#fff,#f2f6fd);font-weight:800;color:#1b2f66;cursor:pointer;box-shadow:0 4px 12px rgba(20,60,140,.06);font-size:16px}
+.cat i{font-size:24px;color:var(--blue2)}
+.cat[aria-pressed=true]{background:linear-gradient(#2459dc,#123fb4);color:#fff;border-color:#123fb4;box-shadow:0 8px 18px rgba(23,70,196,.3)}.cat[aria-pressed=true] i{color:#fff}
+@media(max-width:1000px){.cats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:520px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.pc{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:22px 16px 18px;box-shadow:0 8px 20px rgba(20,60,140,.07);text-decoration:none;transition:transform .2s,box-shadow .2s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(20,60,140,.14)}
+.tag{position:absolute;top:12px;right:12px;padding:2px 12px;border-radius:12px;font-size:14px;font-weight:800;color:#fff}
+.tag.free{background:linear-gradient(#22b357,#138a40)}.tag.paid{background:linear-gradient(#f03e3e,#c92a2a)}.tag.trial{background:linear-gradient(#f5b301,#d18e00);color:#3d2600}
+.pc .ico{width:96px;height:96px;border-radius:24px;display:grid;place-items:center;margin:8px 0 4px;overflow:hidden;box-shadow:0 8px 18px rgba(10,40,120,.18)}
+.pc .ico img{width:100%;height:100%;object-fit:cover}
+.pc h3{font-size:22px;font-weight:900;color:var(--ink)}
+.pc p{margin:0;color:#3a4a70;font-weight:600;font-size:15px;min-height:48px}
+.plats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:2px 0 6px}
+.plat{display:inline-flex;align-items:center;gap:6px;padding:2px 12px;border-radius:12px;background:#eef4ff;color:#163a96;font-weight:800;font-size:14px}
+.plat .fa-android{color:#32b768}.plat .fa-windows{color:#1e88e5}
+.price{font-weight:900;color:var(--navy);font-size:17px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:48px;padding:0 24px;border-radius:24px;border:0;background:linear-gradient(#2459dc,#123fb4);color:#fff;font-weight:800;font-size:17px;cursor:pointer;text-decoration:none;box-shadow:0 6px 14px rgba(23,70,196,.3);white-space:nowrap}
+.cta.g{background:linear-gradient(#22b357,#138a40);box-shadow:0 6px 14px rgba(20,140,60,.3)}
+.cta.o{background:#fff;color:var(--blue);border:1.5px solid var(--blue);box-shadow:none}
+.cta.w{background:linear-gradient(#25c264,#16984a)}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);font-weight:700;padding:30px;background:#fff;border-radius:18px;border:1.5px dashed var(--line)}
+.trust{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:linear-gradient(90deg,#eaf1fe,#f4f8ff);border:1.5px solid #d3e1f7;border-radius:20px;margin-top:22px;padding:6px}
+.trust div{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 10px;font-weight:800;color:#1b2f66;font-size:17px}
+.trust div+div{border-inline-start:1.5px solid #c9d8f1}
+.trust i{font-size:30px;color:var(--blue2)}
+@media(max-width:900px){.trust{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.trust div+div{border:0}}
+</style>
+<main class="wrap">
+<section id="vHome" class="view">
+  <div class="sec"><div class="st"><h2><i class="fa-solid fa-table-cells-large"></i><span id="catTitle">أقسام البرامج</span></h2></div><div class="cats" id="cats"></div></div>
+  <div class="sec"><div class="st"><h2><i class="fa-solid fa-star"></i><span id="listTitle">برامجنا</span></h2></div><div class="cards" id="cards"></div></div>
+  <div class="trust"><div><i class="fa-solid fa-shield-halved"></i>تحميل آمن من المطوّر</div><div><i class="fa-solid fa-bolt"></i>سرعة في التحميل</div><div><i class="fa-solid fa-headset"></i>دعم فني على الواتساب</div><div><i class="fa-solid fa-award"></i>جودة عالية</div><div><i class="fa-solid fa-rotate"></i>تحديثات مستمرة</div></div>
+</section>
+
+<style>
+.pv{margin-top:20px}
+.crumb{display:flex;gap:8px;align-items:center;font-weight:700;color:var(--mut);margin-bottom:12px}.crumb a{color:var(--blue);text-decoration:none}
+.phead{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(280px,360px);gap:24px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:26px;padding:24px;box-shadow:0 10px 26px rgba(20,60,140,.08)}
+.phead .ico{width:140px;height:140px;border-radius:32px;overflow:hidden;box-shadow:0 12px 26px rgba(10,40,120,.25)}.phead .ico img{width:100%;height:100%;object-fit:cover}
+.phead h1{font-size:clamp(30px,3.4vw,46px);font-weight:900;color:var(--navy)}
+.phead .d{font-size:19px;font-weight:600;color:#2a3a62;margin:6px 0 10px}
+.pbox{background:linear-gradient(#f3f7ff,#e8f0fe);border:1.5px solid #cbdcf8;border-radius:22px;padding:18px;display:grid;gap:10px;text-align:center}
+.pbox .pr{font-size:34px;font-weight:900;color:var(--navy);line-height:1.1}.pbox .pr small{font-size:17px;color:var(--mut);font-weight:700}
+.pbox .pr.free{color:var(--ok)}
+.pbox .note{font-weight:700;color:#2a3a62;font-size:15px}
+.dls{display:grid;gap:10px}
+.dl{display:flex;align-items:center;gap:12px;justify-content:center;height:56px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;color:#fff;background:linear-gradient(#2459dc,#123fb4);box-shadow:0 6px 14px rgba(23,70,196,.25)}
+.dl.and{background:linear-gradient(#2fbf6b,#1a9550)}
+.dl i{font-size:24px}.dl small{font-weight:700;opacity:.85;font-size:14px}
+.dl.soon{background:#e6ecf6;color:#5b6b8c;box-shadow:none;cursor:default}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;margin-top:20px;align-items:start}
+.box{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 8px 20px rgba(20,60,140,.06)}
+.box h2{font-size:23px;font-weight:900;color:var(--navy);margin-bottom:12px;display:flex;gap:10px;align-items:center}.box h2 i{color:var(--blue2)}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.feat{display:flex;gap:12px;align-items:flex-start;background:#f6f9ff;border:1px solid #e1eaf8;border-radius:16px;padding:12px 14px;font-weight:700}
+.feat i{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(#2c6ae6,#1746c4);color:#fff;font-size:19px}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px}
+.steps li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.steps li::before{counter-increment:s;content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:linear-gradient(#2c6ae6,#1746c4);color:#fff;display:grid;place-items:center;font-weight:800}
+.tabs2{display:flex;gap:8px;margin-bottom:12px}.tabs2 button{height:42px;padding:0 18px;border-radius:21px;border:1.5px solid #c9d8f1;background:#fff;font-weight:800;color:#163a96;cursor:pointer}.tabs2 button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.gal{position:relative}
+.gtrack{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:6px;scrollbar-width:thin}
+.gtrack figure{flex:0 0 min(86%,720px);margin:0;scroll-snap-align:start}
+.gtrack img{width:100%;display:block;border-radius:16px;border:1.5px solid var(--line);box-shadow:0 8px 18px rgba(20,60,140,.12)}
+.gtrack.ph figure{flex:0 0 min(46%,250px)}.gtrack.ph img{border-radius:26px}
+.gtrack figcaption{text-align:center;font-weight:700;color:var(--mut);margin-top:6px}
+.gnav{display:flex;justify-content:center;gap:10px;margin-top:10px}.gnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid #c9d8f1;background:#fff;color:var(--blue);font-size:18px;cursor:pointer}
+.soonbox{text-align:center;padding:34px 16px;border:1.5px dashed #c9d8f1;border-radius:18px;color:var(--mut);font-weight:700}
+.soonbox i{font-size:40px;color:#b8c9e8;display:block;margin-bottom:8px}
+@media(max-width:1000px){.phead{grid-template-columns:auto minmax(0,1fr)}.pbox{grid-column:1/-1}.pgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.phead{grid-template-columns:minmax(0,1fr);text-align:center}.phead .ico{margin:auto;width:110px;height:110px}.feats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="vProg" class="view pv" hidden></section>
+
+<style>
+.page{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.page .box p{font-weight:600;color:#2a3a62;margin:0 0 10px}
+.ctc{display:flex;align-items:center;gap:16px;background:linear-gradient(#eafaf0,#dcf5e6);border:1.5px solid #b7e5c8;border-radius:22px;padding:20px;flex-wrap:wrap}
+.ctc>i{font-size:64px;color:#25c264}.ctc b{display:block;font-size:24px;font-weight:900}.ctc span{font-weight:700;color:#1b5e38}
+@media(max-width:800px){.page{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="vAbout" class="view" hidden><div class="page">
+  <div class="box"><h2><i class="fa-solid fa-users"></i>من نحن</h2><p><b>تطبيقاتك برو</b> هو المكان اللي بنجمع فيه برامجنا وتطبيقاتنا للويندوز والأندرويد، عشان تلاقي كل اللي محتاجه في مكان واحد وتحمّله من المصدر مباشرة.</p><p>بنعمل برامج عربية سهلة، بتحل مشاكل حقيقية: إدارة السنتر، تسريع الجهاز والنت، تنظيم المهام، والمونتاج. وفيه برامج مجانية بالكامل، وبرامج باشتراك بسيط.</p><p>كل البرامج من تطوير <b>م/ أحمد عبد الكريم</b>، والدعم الفني على الواتساب.</p></div>
+  <div class="box"><h2><i class="fa-solid fa-heart"></i>ليه تطبيقاتك برو؟</h2><div class="feats" style="grid-template-columns:minmax(0,1fr)"><div class="feat"><i class="fa-solid fa-language"></i><span>برامج بالعربي وسهلة لأي حد</span></div><div class="feat"><i class="fa-solid fa-shield-halved"></i><span>تحميل مباشر من المطوّر، من غير مواقع وسيطة</span></div><div class="feat"><i class="fa-solid fa-headset"></i><span>دعم فني ورد سريع على الواتساب</span></div><div class="feat"><i class="fa-solid fa-rotate"></i><span>تحديثات ومميزات جديدة باستمرار</span></div></div></div>
+</div></section>
+<section id="vContact" class="view" hidden><div class="page">
+  <div class="box"><h2><i class="fa-solid fa-comments"></i>تواصل معنا</h2><p>لأي استفسار، أو اشتراك، أو مشكلة في برنامج، أو اقتراح لبرنامج جديد، كلّمنا على الواتساب وهنرد عليك في أقرب وقت.</p>
+    <div class="ctc"><i class="fa-brands fa-whatsapp"></i><div style="flex:1"><b>واتساب</b><span>للاشتراك والدعم الفني والاستفسارات</span></div><a class="cta w" href="https://wa.me/201128063600?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%D9%83%20%D8%A8%D8%B1%D9%88" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>ابدأ المحادثة</a></div></div>
+  <div class="box" id="policy"><h2><i class="fa-solid fa-file-shield"></i>معلومات مهمة</h2><p><b>سياسة الخصوصية:</b> برامجنا بتحفظ بياناتك على جهازك انت. الموقع ده مش بيطلب منك أي بيانات شخصية، ومش بيسجّل حساب ليك.</p><p><b>شروط الاستخدام:</b> البرامج المدفوعة بتشتغل بكود تفعيل خاص بجهازك، وممنوع مشاركة الكود أو بيعه. البرامج المجانية متاحة للاستخدام الشخصي.</p><p><b>الأسئلة الشائعة:</b> لو الويندوز طلّعلك تحذير وانت بتسطّب، دوس More info ثم Run anyway. ولو الأندرويد رفض، فعّل «السماح من هذا المصدر» من الإعدادات.</p></div>
+</div></section>
+</main>
+
+<style>
+.foot{background:linear-gradient(100deg,#071d58,#0a2a7a 60%,#0d3192);color:#fff;margin-top:30px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:24px;padding-top:30px;padding-bottom:24px}
+.foot h3{font-size:18px;font-weight:800;margin-bottom:10px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.foot ul a{text-decoration:none;color:rgba(255,255,255,.85);font-weight:600}.foot ul a:hover{color:var(--gold)}
+.fb{display:flex;align-items:center;gap:12px}.fb img{width:84px}.fb b{display:block;font-size:30px;font-weight:900}.fb small{display:block;color:var(--gold);font-weight:800;letter-spacing:1px;direction:ltr;text-align:right}
+.foot p{color:rgba(255,255,255,.85);font-weight:600}
+.soc{display:flex;gap:10px}.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#25c264;color:#fff;font-size:22px;text-decoration:none}
+.copy{border-top:1px solid rgba(255,255,255,.15);text-align:center;padding:14px;font-weight:600;color:rgba(255,255,255,.8);font-size:15px}
+@media(max-width:900px){.foot .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div><div class="fb"><img src="img/logo.png" alt=""><span><b>تطبيقاتك برو</b><small>Tatbiqatak Pro</small></span></div><p>معك دائمًا … في عالم التكنولوجيا</p></div>
+    <div><h3>روابط سريعة</h3><ul><li><a href="#home">الرئيسية</a></li><li><a href="#free">البرامج المجانية</a></li><li><a href="#paid">البرامج المدفوعة</a></li><li><a href="#about">من نحن</a></li></ul></div>
+    <div><h3>معلومات مهمة</h3><ul><li><a href="#contact">سياسة الخصوصية</a></li><li><a href="#contact">شروط الاستخدام</a></li><li><a href="#contact">الأسئلة الشائعة</a></li><li><a href="#contact">اتصل بنا</a></li></ul></div>
+    <div><h3>تابعنا</h3><div class="soc"><a href="https://wa.me/201128063600" target="_blank" rel="noopener" aria-label="واتساب"><i class="fa-brands fa-whatsapp"></i></a></div><p style="margin-top:12px">كل جديد بيوصلك على الواتساب أول بأول.</p></div>
+  </div>
+  <div class="copy">© تطبيقاتك برو - جميع الحقوق محفوظة · تطوير م/ أحمد عبد الكريم</div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WA='201128063600';
+// download links: fill these after uploading the files (e.g. GitHub Releases)
+const CATS=[['all','fa-table-cells-large','جميع الأقسام'],['media','fa-photo-film','وسائط متعددة'],['business','fa-briefcase','برامج الأعمال'],['internet','fa-globe','الإنترنت'],['system','fa-screwdriver-wrench','أدوات النظام'],['security','fa-shield-halved','أمن وحماية'],['design','fa-palette','تصميم ومونتاج'],['games','fa-gamepad','ألعاب']];
+const icon=(g1,g2,fa)=>`data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${g1}"/><stop offset="1" stop-color="${g2}"/></linearGradient></defs><rect width="96" height="96" rx="24" fill="url(#g)"/>${fa}</svg>`)}`;
+const P=[
+ {id:'center-pro',name:'سنتر برو',img:'img/center-pro.png',cats:['business'],type:'paid',price:'500 ج',per:'شهريًا',plats:['win','and'],added:'2026-12-11',
+  short:'إدارة سنتر الدروس الخصوصية: حضور ومصاريف ودرجات وتقارير لولي الأمر',
+  desc:'برنامج متكامل لإدارة السنتر أو المدرس: حضور الطلاب بكارت QR في ثانية، متابعة المصاريف الشهرية، رصد الدرجات، وتقارير وإيصالات بتتبعت لولي الأمر على الواتساب كصورة احترافية.',
+  note:'جرّبه 7 أيام مجانًا، وبعدها فعّل الاشتراك بكود.',
+  feats:[['qrcode','حضور بكارت QR والكاميرا بتلقط الكارت أوتوماتيك'],['sack-dollar','متابعة المصاريف ومين عليه فلوس'],['chart-column','رصد الدرجات والتقدير والترتيب'],['brands fa-whatsapp','تقارير وإيصالات لولي الأمر على الواتساب'],['bullhorn','إعلانات لجروبات الواتساب برسالة واحدة'],['hourglass-half','حالة متأخر وتنبيهات الغياب المتكرر'],['wifi','بيشتغل من غير نت والبيانات على جهازك'],['gift','ادعُ زميلك واكسب شهر مجانًا']],
+  shots:[['cp-home','الرئيسية'],['cp-attendance','تسجيل الحضور'],['cp-students','الطلاب'],['cp-payments','المصاريف'],['cp-profile','ملف الطالب'],['cp-receipt','إيصال الاستلام']],
+  dl:{win:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/CenterPro-Setup.exe',and:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/CenterPro.apk'},size:{win:'82 ميجا',and:'5 ميجا'},ver:'1.0.4'},
+ {id:'flash-boost',name:'فلاش بوست',img:'img/flash-boost.png',cats:['system','internet','games'],type:'free',plats:['win','and'],added:'2026-12-10',
+  short:'تسريع الجهاز والنت: VPN وقياس السرعة ووضع الألعاب',
+  desc:'كل أدوات جهازك في مكان واحد: VPN، قياس سرعة النت، وضع الألعاب، التحكم في الإنترنت، وقياس استهلاك الإنترنت على الجهاز.',
+  note:'مجاني بالكامل.',
+  feats:[['microchip','كل خواص الجهاز ومعلوماته'],['user-shield','VPN'],['gauge-high','قياس سرعة الإنترنت'],['gamepad','وضع الألعاب'],['sliders','التحكم في الإنترنت'],['chart-pie','قياس استهلاك الإنترنت على الجهاز']],
+  ver:'1.1',phone:true,shots:[['fb-1','الرئيسية'],['fb-2','قياس السرعة'],['fb-3','تسريع النت'],['fb-4','الاستهلاك'],['fb-5','أكثر البرامج استهلاكًا'],['fb-6','الإعدادات']],dl:{win:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/FlashBoost-Setup.exe',and:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/FlashBoost.apk'},size:{win:'1.6 ميجا',and:'0.5 ميجا'}},
+ {id:'task-flow',name:'تاسك فلو',img:'img/task-flow.png',cats:['business'],type:'free',plats:['and'],added:'2026-12-09',
+  short:'مهامك اليومية بمميزات خاصة، ومعاها الأذان والمصحف والأذكار',
+  desc:'تطبيق لتنظيم المهام اليومية بمميزات خاصة، ومعاه مواقيت الأذان، والمصحف، والأذكار، في تطبيق واحد.',
+  note:'مجاني بالكامل · للأندرويد فقط.',
+  feats:[['list-check','قايمة مهام بمميزات خاصة'],['mosque','الأذان ومواقيت الصلاة'],['book-quran','المصحف الشريف'],['hands-praying','الأذكار']],
+  phone:true,shots:[['tf-1','المهام'],['tf-2','مواقيت الأذان والتنبيهات'],['tf-3','القرآن الكريم'],['tf-4','الآية والتفسير'],['tf-5','تنبيه قبل الأذان والأذكار'],['tf-6','حان الآن موعد الصلاة']],dl:{and:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/TaskFlow.apk'},size:{and:'22 ميجا'},ver:'2.3'},
+ {id:'wamda',name:'ومضة مونتاج',img:'img/wamda.png',cats:['design','media','games'],type:'trial',price:'مجاني 3 شهور',plats:['win','and'],added:'2026-12-08',
+  short:'مونتاج يدوي وبالذكاء الاصطناعي، ومونتاج ببجي والألعاب',
+  desc:'برنامج مخصص للمونتاج: مونتاج يدوي كامل، ومونتاج بالذكاء الاصطناعي، ومونتاج مخصص لببجي موبايل والألعاب.',
+  note:'مجاني لمدة 3 شهور.',
+  feats:[['scissors','مونتاج يدوي كامل'],['wand-magic-sparkles','مونتاج بالذكاء الاصطناعي'],['crosshairs','مونتاج ببجي موبايل'],['gamepad','مونتاج الجيمز']],
+  shots:[['wm-home','الواجهة الرئيسية'],['wm-editor','محرر المونتاج']],dl:{win:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/WamdaMontage-Setup.exe',and:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/WamdaMontage.apk'},size:{win:'1.7 ميجا',and:'1.8 ميجا'},ver:'2.0'}
+];
+const tagOf=p=>p.type==='free'?'<span class="tag free">مجاني</span>':p.type==='paid'?'<span class="tag paid">مدفوع</span>':'<span class="tag trial">مجاني 3 شهور</span>';
+const platOf=k=>k==='win'?'<span class="plat"><i class="fa-brands fa-windows"></i>ويندوز</span>':'<span class="plat"><i class="fa-brands fa-android"></i>أندرويد</span>';
+const fi=f=>f.includes('brands')?`<i class="fa-${f}"></i>`:`<i class="fa-solid fa-${f}"></i>`;
+let cat='all',filter='',query='';
+function card(p){const btn=p.type==='paid'?`<span class="cta"><i class="fa-solid fa-cart-shopping"></i>اشترك الآن</span>`:`<span class="cta"><i class="fa-solid fa-download"></i>تحميل مجاني</span>`;
+  return `<a class="pc" href="#app-${esc(p.id)}">${tagOf(p)}<span class="ico"><img src="${esc(p.img)}" alt=""></span><h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><div class="plats">${p.plats.map(platOf).join('')}</div>${p.type==='paid'?`<div class="price">${esc(p.price)} <small style="color:#5b6b8c">/ ${esc(p.per)}</small></div>`:''}${btn}</a>`}
+function rCats(){$('#cats').innerHTML=CATS.map(c=>`<button class="cat" data-c="${c[0]}" aria-pressed="${cat===c[0]}"><i class="fa-solid ${c[1]}"></i>${c[2]}</button>`).join('')}
+function rList(){let L=P.slice();
+  if(filter==='free')L=L.filter(p=>p.type!=='paid');if(filter==='paid')L=L.filter(p=>p.type==='paid');if(filter==='new')L.sort((a,b)=>b.added.localeCompare(a.added));
+  if(cat!=='all')L=L.filter(p=>p.cats.includes(cat));
+  const q=query.trim().toLowerCase();if(q)L=L.filter(p=>[p.name,p.short,p.desc,...p.feats.map(f=>f[1])].join(' ').toLowerCase().includes(q));
+  const t={'':'برامجنا',free:'البرامج المجانية',paid:'البرامج المدفوعة',new:'أحدث البرامج'}[filter];
+  $('#listTitle').textContent=q?`نتايج البحث عن «${query.trim()}»`:(cat!=='all'?CATS.find(c=>c[0]===cat)[2]:t);
+  $('#cards').innerHTML=L.length?L.map(card).join(''):`<div class="empty"><i class="fa-regular fa-face-smile" style="font-size:30px;display:block;margin-bottom:6px"></i>${q?'مفيش برنامج بالاسم ده لسه.':'برامج القسم ده جاية قريب إن شاء الله.'}</div>`}
+function rProg(p){const wa=`https://wa.me/${WA}?text=${encodeURIComponent('السلام عليكم، عايز '+(p.type==='paid'?'أشترك في':'أستفسر عن')+' برنامج '+p.name)}`;
+  const dls=p.plats.map(k=>{const u=p.dl[k],lab=k==='win'?'تحميل للويندوز':'تحميل للأندرويد',ic=k==='win'?'fa-windows':'fa-android';return u?`<a class="dl ${k==='and'?'and':''}" href="${esc(u)}" rel="noopener"><i class="fa-brands ${ic}"></i>${lab}${p.size[k]?` <small>(${esc(p.size[k])})</small>`:''}</a>`:`<span class="dl soon"><i class="fa-brands ${ic}"></i>${lab}: قريبًا</span>`}).join('');
+  const prBox=p.type==='paid'?`<div class="pr">${esc(p.price)} <small>/ ${esc(p.per)}</small></div>`:`<div class="pr free">${p.type==='free'?'مجاني':esc(p.price)}</div>`;
+  const inst=`<div class="tabs2">${p.plats.map((k,i)=>`<button data-inst="${k}" aria-pressed="${i===0}">${k==='win'?'ويندوز':'أندرويد'}</button>`).join('')}</div>
+   <ol class="steps" data-ik="win" ${p.plats[0]==='win'?'':'hidden'}><li><span>نزّل ملف التسطيب وافتحه.</span></li><li><span>لو ظهر تحذير «Windows protected your PC»، دوس <b>More info</b> ثم <b>Run anyway</b>.</span></li><li><span>اختار القرص اللي تحب تسطّب عليه، ودوس تسطيب.</span></li><li><span>هتلاقي أيقونة البرنامج على سطح المكتب.</span></li></ol>
+   <ol class="steps" data-ik="and" ${p.plats[0]==='and'?'':'hidden'}><li><span>نزّل ملف الـ APK على الموبايل وافتحه.</span></li><li><span>لو الموبايل رفض، دوس <b>الإعدادات</b> وفعّل <b>السماح من هذا المصدر</b>.</span></li><li><span>دوس <b>تثبيت</b>، ولو ظهر تحذير Play Protect دوس <b>تثبيت على أي حال</b>.</span></li><li><span>هتلاقي أيقونة البرنامج مع باقي التطبيقات.</span></li></ol>`;
+  const gal=p.shots.length?`<div class="gal"><div class="gtrack ${p.phone?'ph':''}" id="gt">${p.shots.map(s=>`<figure><img src="img/shots/${esc(s[0])}.jpg" alt="${esc(s[1])}" loading="lazy"><figcaption>${esc(s[1])}</figcaption></figure>`).join('')}</div><div class="gnav"><button data-g="1" aria-label="السابقة"><i class="fa-solid fa-chevron-right"></i></button><button data-g="-1" aria-label="التالية"><i class="fa-solid fa-chevron-left"></i></button></div></div>`:`<div class="soonbox"><i class="fa-regular fa-images"></i>صور البرنامج هتنزل قريب.</div>`;
+  $('#vProg').innerHTML=`<div class="crumb"><a href="#home">الرئيسية</a><i class="fa-solid fa-chevron-left" style="font-size:12px"></i><span>${esc(p.name)}</span></div>
+   <div class="phead"><span class="ico"><img src="${esc(p.img)}" alt=""></span><div>${tagOf(p).replace('class="tag','style="position:static;display:inline-block;margin-bottom:8px" class="tag')}<h1>${esc(p.name)}</h1><p class="d">${esc(p.desc)}</p><div class="plats" style="justify-content:flex-start">${p.plats.map(platOf).join('')}${p.ver?`<span class="plat" style="background:#fff6e0;color:#8a5200"><i class="fa-solid fa-code-branch"></i>الإصدار ${esc(p.ver)}</span>`:''}</div></div>
+    <div class="pbox">${prBox}<div class="note">${esc(p.note)}</div><div class="dls">${dls}</div>${p.type==='paid'?`<a class="cta w" href="${wa}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>اشترك على الواتساب</a>`:`<a class="cta o" href="${wa}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>استفسار على الواتساب</a>`}</div></div>
+   <div class="pgrid"><div class="box"><h2><i class="fa-solid fa-images"></i>صور من البرنامج</h2>${gal}</div><div style="display:grid;gap:20px"><div class="box"><h2><i class="fa-solid fa-star"></i>المميزات</h2><div class="feats">${p.feats.map(f=>`<div class="feat">${fi(f[0])}<span>${esc(f[1])}</span></div>`).join('')}</div></div><div class="box"><h2><i class="fa-solid fa-list-ol"></i>طريقة التسطيب</h2>${inst}</div></div></div>`;
+  document.title=p.name+' · تطبيقاتك برو'}
+function route(){const h=location.hash.slice(1)||'home';$('#menu').classList.remove('on');
+  const prog=h.startsWith('app-')?P.find(p=>'app-'+p.id===h):null;
+  $('#vHome').hidden=!!prog||h==='about'||h==='contact';$('#vProg').hidden=!prog;$('#vAbout').hidden=h!=='about';$('#vContact').hidden=h!=='contact';$('#heroSec').hidden=!!prog||h==='about'||h==='contact';
+  document.querySelectorAll('#menu a').forEach(a=>a.setAttribute('aria-current',a.dataset.r===h||(h==='home'&&a.dataset.r==='home')));
+  if(prog){rProg(prog);window.scrollTo(0,0);return}
+  document.title='تطبيقاتك برو';
+  if(['free','paid','new'].includes(h)){filter=h;cat='all'}else if(h==='home'){filter=''}
+  rCats();rList();
+  if(['free','paid','new','categories'].includes(h)){const el=h==='categories'?$('#cats'):$('#cards');setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'start'}),30)}else if(h!=='home')window.scrollTo(0,0)}
+document.addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){cat=c.dataset.c;rCats();rList();return}
+  const g=e.target.closest('[data-g]');if(g){const t=$('#gt');if(t)t.scrollBy({left:(+g.dataset.g)*-t.clientWidth*.9,behavior:'smooth'});return}
+  const ib=e.target.closest('[data-inst]');if(ib){document.querySelectorAll('[data-inst]').forEach(b=>b.setAttribute('aria-pressed',b===ib));document.querySelectorAll('[data-ik]').forEach(o=>o.hidden=o.dataset.ik!==ib.dataset.inst);return}});
+document.addEventListener('keydown',e=>{const t=$('#gt');if(!t||$('#vProg').hidden)return;if(e.key==='ArrowLeft')t.scrollBy({left:-t.clientWidth*.9,behavior:'smooth'});if(e.key==='ArrowRight')t.scrollBy({left:t.clientWidth*.9,behavior:'smooth'})});
+$('#burger').addEventListener('click',()=>$('#menu').classList.toggle('on'));
+$('#sForm').addEventListener('submit',e=>{e.preventDefault();query=$('#q').value;cat='all';rCats();rList();$('#cards').scrollIntoView({behavior:'smooth',block:'start'})});
+$('#q').addEventListener('input',()=>{query=$('#q').value;rList()});
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
