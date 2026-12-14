@@ -125,6 +125,7 @@ main{padding-bottom:30px}
 .plat{display:inline-flex;align-items:center;gap:6px;padding:2px 12px;border-radius:12px;background:#eef4ff;color:#163a96;font-weight:800;font-size:14px}
 .plat .fa-android{color:#32b768}.plat .fa-windows{color:#1e88e5}
 .price{font-weight:900;color:var(--navy);font-size:17px}
+.warn{display:flex;gap:10px;align-items:flex-start;text-align:right;background:#fff6e0;border:1.5px solid #f3c96b;color:#7a4b00;border-radius:14px;padding:10px 12px;margin:0 0 12px;font-weight:700;font-size:14px;line-height:1.6}.warn i{color:#d98a00;margin-top:4px}
 .cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:48px;padding:0 24px;border-radius:24px;border:0;background:linear-gradient(#2459dc,#123fb4);color:#fff;font-weight:800;font-size:17px;cursor:pointer;text-decoration:none;box-shadow:0 6px 14px rgba(23,70,196,.3);white-space:nowrap}
 .cta.g{background:linear-gradient(#22b357,#138a40);box-shadow:0 6px 14px rgba(20,140,60,.3)}
 .cta.o{background:#fff;color:var(--blue);border:1.5px solid var(--blue);box-shadow:none}
@@ -232,13 +233,13 @@ const WA='201128063600';
 const CATS=[['all','fa-table-cells-large','جميع الأقسام'],['media','fa-photo-film','وسائط متعددة'],['business','fa-briefcase','برامج الأعمال'],['internet','fa-globe','الإنترنت'],['system','fa-screwdriver-wrench','أدوات النظام'],['security','fa-shield-halved','أمن وحماية'],['design','fa-palette','تصميم ومونتاج'],['games','fa-gamepad','ألعاب']];
 const icon=(g1,g2,fa)=>`data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${g1}"/><stop offset="1" stop-color="${g2}"/></linearGradient></defs><rect width="96" height="96" rx="24" fill="url(#g)"/>${fa}</svg>`)}`;
 const P=[
- {id:'center-pro',name:'سنتر برو',img:'img/center-pro.png',cats:['business'],type:'paid',price:'500 ج',per:'شهريًا',plats:['win','and'],added:'2026-12-11',
+ {id:'center-pro',name:'سنتر برو',img:'img/center-pro.png',cats:['business'],type:'trial',price:'مجاني 3 شهور',plats:['win','and'],added:'2026-12-11',
   short:'إدارة سنتر الدروس الخصوصية: حضور ومصاريف ودرجات وتقارير لولي الأمر',
-  desc:'برنامج متكامل لإدارة السنتر أو المدرس: حضور الطلاب بكارت QR في ثانية، متابعة المصاريف الشهرية، رصد الدرجات، وتقارير وإيصالات بتتبعت لولي الأمر على الواتساب كصورة احترافية.',
-  note:'جرّبه 7 أيام مجانًا، وبعدها فعّل الاشتراك بكود.',
-  feats:[['qrcode','حضور بكارت QR والكاميرا بتلقط الكارت أوتوماتيك'],['sack-dollar','متابعة المصاريف ومين عليه فلوس'],['chart-column','رصد الدرجات والتقدير والترتيب'],['brands fa-whatsapp','تقارير وإيصالات لولي الأمر على الواتساب'],['bullhorn','إعلانات لجروبات الواتساب برسالة واحدة'],['hourglass-half','حالة متأخر وتنبيهات الغياب المتكرر'],['wifi','بيشتغل من غير نت والبيانات على جهازك'],['gift','ادعُ زميلك واكسب شهر مجانًا']],
+  desc:'برنامج متكامل لإدارة السنتر أو المدرس: حضور الطلاب بكارت QR في ثانية، متابعة المصاريف الشهرية، رصد الدرجات، وتقارير وإيصالات بتتبعت لولي الأمر على الواتساب كصورة احترافية بـ 8 ستايلات ألوان تختار منها، ومخزن لأرشيف الشهور تدوّر فيه على أي طالب في أي شهر.',
+  note:'مجاني بالكامل أول 3 شهور بكل المميزات، وبعدها تقدر تكمّل باشتراك شهري.',
+  feats:[['qrcode','حضور بكارت QR والكاميرا بتلقط الكارت أوتوماتيك'],['sack-dollar','متابعة المصاريف ومين عليه فلوس'],['chart-column','رصد الدرجات والتقدير والترتيب'],['brands fa-whatsapp','تقارير وإيصالات لولي الأمر على الواتساب'],['bullhorn','إعلانات لجروبات الواتساب برسالة واحدة'],['hourglass-half','حالة متأخر وتنبيهات الغياب المتكرر'],['wifi','بيشتغل من غير نت والبيانات على جهازك'],['box-archive','مخزن لأرشيف الشهور والبحث عن أي طالب'],['palette','8 ستايلات ألوان للتقارير والكروت'],['gift','ادعُ زميلك واكسب شهر مجانًا']],
   shots:[['cp-home','الرئيسية'],['cp-attendance','تسجيل الحضور'],['cp-students','الطلاب'],['cp-payments','المصاريف'],['cp-profile','ملف الطالب'],['cp-receipt','إيصال الاستلام']],
-  dl:{win:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/CenterPro-Setup.exe',and:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/CenterPro.apk'},size:{win:'82 ميجا',and:'5 ميجا'},ver:'1.0.4'},
+  dl:{win:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/CenterPro-Setup.exe',and:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/CenterPro.apk'},size:{win:'82 ميجا',and:'5 ميجا'},ver:'1.0.6'},
  {id:'flash-boost',name:'فلاش بوست',img:'img/flash-boost.png',cats:['system','internet','games'],type:'free',plats:['win','and'],added:'2026-12-10',
   short:'تسريع الجهاز والنت: VPN وقياس السرعة ووضع الألعاب',
   desc:'كل أدوات جهازك في مكان واحد: VPN، قياس سرعة النت، وضع الألعاب، التحكم في الإنترنت، وقياس استهلاك الإنترنت على الجهاز.',
@@ -254,11 +255,11 @@ const P=[
  {id:'wamda',name:'ومضة مونتاج',img:'img/wamda.png',cats:['design','media','games'],type:'trial',price:'مجاني 3 شهور',plats:['win','and'],added:'2026-12-08',
   short:'مونتاج يدوي وبالذكاء الاصطناعي، ومونتاج ببجي والألعاب',
   desc:'برنامج مخصص للمونتاج: مونتاج يدوي كامل، ومونتاج بالذكاء الاصطناعي، ومونتاج مخصص لببجي موبايل والألعاب.',
-  note:'مجاني لمدة 3 شهور.',
+  note:'مجاني لمدة 3 شهور.',warn:'لو عندك نسخة قديمة من ومضة مونتاج على الموبايل، امسحها الأول وبعدين نزّل النسخة الجديدة 2.1، وإلا التسطيب مش هيكمل. ولو عندك مشاريع مهمة، صدّرها أو احفظها قبل ما تمسح.',
   feats:[['scissors','مونتاج يدوي كامل'],['wand-magic-sparkles','مونتاج بالذكاء الاصطناعي'],['crosshairs','مونتاج ببجي موبايل'],['gamepad','مونتاج الجيمز']],
-  shots:[['wm-home','الواجهة الرئيسية'],['wm-editor','محرر المونتاج']],dl:{win:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/WamdaMontage-Setup.exe',and:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/WamdaMontage.apk'},size:{win:'1.7 ميجا',and:'1.8 ميجا'},ver:'2.0'}
+  shots:[['wm-home','الواجهة الرئيسية'],['wm-editor','محرر المونتاج']],dl:{win:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/WamdaMontage-Setup.exe',and:'https://github.com/ahmedmans3002-lab/ahmedmans3002-lab.github.io/releases/latest/download/WamdaMontage.apk'},size:{win:'1.7 ميجا',and:'1.8 ميجا'},ver:'2.1'}
 ];
-const tagOf=p=>p.type==='free'?'<span class="tag free">مجاني</span>':p.type==='paid'?'<span class="tag paid">مدفوع</span>':'<span class="tag trial">مجاني 3 شهور</span>';
+const tagOf=p=>p.tag?`<span class="tag trial">${esc(p.tag)}</span>`:p.type==='free'?'<span class="tag free">مجاني</span>':p.type==='paid'?'<span class="tag paid">مدفوع</span>':'<span class="tag trial">مجاني 3 شهور</span>';
 const platOf=k=>k==='win'?'<span class="plat"><i class="fa-brands fa-windows"></i>ويندوز</span>':'<span class="plat"><i class="fa-brands fa-android"></i>أندرويد</span>';
 const fi=f=>f.includes('brands')?`<i class="fa-${f}"></i>`:`<i class="fa-solid fa-${f}"></i>`;
 let cat='all',filter='',query='';
@@ -281,7 +282,7 @@ function rProg(p){const wa=`https://wa.me/${WA}?text=${encodeURIComponent('ال�
   const gal=p.shots.length?`<div class="gal"><div class="gtrack ${p.phone?'ph':''}" id="gt">${p.shots.map(s=>`<figure><img src="img/shots/${esc(s[0])}.jpg" alt="${esc(s[1])}" loading="lazy"><figcaption>${esc(s[1])}</figcaption></figure>`).join('')}</div><div class="gnav"><button data-g="1" aria-label="السابقة"><i class="fa-solid fa-chevron-right"></i></button><button data-g="-1" aria-label="التالية"><i class="fa-solid fa-chevron-left"></i></button></div></div>`:`<div class="soonbox"><i class="fa-regular fa-images"></i>صور البرنامج هتنزل قريب.</div>`;
   $('#vProg').innerHTML=`<div class="crumb"><a href="#home">الرئيسية</a><i class="fa-solid fa-chevron-left" style="font-size:12px"></i><span>${esc(p.name)}</span></div>
    <div class="phead"><span class="ico"><img src="${esc(p.img)}" alt=""></span><div>${tagOf(p).replace('class="tag','style="position:static;display:inline-block;margin-bottom:8px" class="tag')}<h1>${esc(p.name)}</h1><p class="d">${esc(p.desc)}</p><div class="plats" style="justify-content:flex-start">${p.plats.map(platOf).join('')}${p.ver?`<span class="plat" style="background:#fff6e0;color:#8a5200"><i class="fa-solid fa-code-branch"></i>الإصدار ${esc(p.ver)}</span>`:''}</div></div>
-    <div class="pbox">${prBox}<div class="note">${esc(p.note)}</div><div class="dls">${dls}</div>${p.type==='paid'?`<a class="cta w" href="${wa}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>اشترك على الواتساب</a>`:`<a class="cta o" href="${wa}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>استفسار على الواتساب</a>`}</div></div>
+    <div class="pbox">${prBox}<div class="note">${esc(p.note)}</div>${p.warn?`<div class="warn"><i class="fa-solid fa-triangle-exclamation"></i><span>${esc(p.warn)}</span></div>`:''}<div class="dls">${dls}</div>${p.type==='paid'?`<a class="cta w" href="${wa}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>اشترك على الواتساب</a>`:`<a class="cta o" href="${wa}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>استفسار على الواتساب</a>`}</div></div>
    <div class="pgrid"><div class="box"><h2><i class="fa-solid fa-images"></i>صور من البرنامج</h2>${gal}</div><div style="display:grid;gap:20px"><div class="box"><h2><i class="fa-solid fa-star"></i>المميزات</h2><div class="feats">${p.feats.map(f=>`<div class="feat">${fi(f[0])}<span>${esc(f[1])}</span></div>`).join('')}</div></div><div class="box"><h2><i class="fa-solid fa-list-ol"></i>طريقة التسطيب</h2>${inst}</div></div></div>`;
   document.title=p.name+' · تطبيقاتك برو'}
 function route(){const h=location.hash.slice(1)||'home';$('#menu').classList.remove('on');
