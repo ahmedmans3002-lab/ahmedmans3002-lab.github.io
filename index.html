@@ -328,5 +328,10 @@ $('#q').addEventListener('input',()=>{query=$('#q').value;rList()});
 window.addEventListener('hashchange',route);route();
 }
 </script>
+<script>
+/* عدّاد زيارات الموقع (خدمة مجانية) — بيسجّل زيارة واحدة لكل جلسة تصفّح */
+(function(){try{if(sessionStorage.getItem('tp_counted'))return;sessionStorage.setItem('tp_counted','1');
+fetch('https://abacus.jasoncameron.dev/hit/tatbiqatakpro-site-9f3a/visits',{mode:'cors',cache:'no-store'}).catch(function(){});}catch(e){}})();
+</script>
 </body>
 </html>
